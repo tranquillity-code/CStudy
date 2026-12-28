@@ -1,8 +1,9 @@
-# CLion
+# Local editor settings
+.vscode/
 .idea/
-cmake-build-*/
 
 # CMake
+cmake-build-*/
 build/
 CMakeFiles/
 CMakeCache.txt
